@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<meta name="theme-color" content="#10271f">
+<title>HOKM CLUB</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root{--bg:#0c1c17;--panel:#17352a;--gold:#d8b76a;--cream:#f5eedc;--muted:#b9c8bd}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#214a38,var(--bg) 65%);color:var(--cream);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid #ffffff18}
+.brand{font-size:20px;font-weight:800;letter-spacing:1px;color:var(--gold)}.tag{font-size:11px;color:var(--muted)}
+main{max-width:520px;margin:auto;padding:18px}.hero{background:linear-gradient(145deg,#214a38,#12271f);border:1px solid #d8b76a55;border-radius:22px;padding:22px;text-align:center;box-shadow:0 18px 45px #0005}
+.hero .cards{font-size:42px;letter-spacing:5px;margin:8px}.hero h1{margin:8px 0;color:var(--gold);font-size:24px}.hero p{color:var(--muted);font-size:13px;line-height:1.8}
+.actions{display:grid;gap:12px;margin-top:18px}.btn{border:1px solid #d8b76a66;border-radius:14px;padding:15px;background:#1b3d2e;color:var(--cream);font-size:15px;font-weight:bold}.btn.primary{background:linear-gradient(120deg,#d8b76a,#a77e35);color:#17231b;border:0}
+.panel{margin-top:18px;padding:16px;background:#142b22;border:1px solid #ffffff16;border-radius:18px}.panel h2{font-size:14px;color:var(--gold);margin:0 0 10px}.panel p{font-size:12px;color:var(--muted);line-height:1.8;margin:0}
+footer{text-align:center;color:#789184;font-size:10px;padding:24px}
+</style>
+</head>
+<body>
+<header><div class="brand">♠ HOKM CLUB</div><div class="tag">بازی آنلاین حکم</div></header>
+<main>
+<section class="hero">
+<div class="cards">♠ ♥ ♦ ♣</div>
+<h1>آماده‌ای حکم کنی؟</h1>
+<p>با دوستانت میز بساز یا به بازیکنان آنلاین بپیوند. رقابت دوستانه، امتیاز و جدول رتبه‌بندی.</p>
+</section>
+<div class="actions">
+<button class="btn primary" onclick="notify('بخش بازی آنلاین در مرحله اتصال به سرور است.')">🎴 بازی با افراد آنلاین</button>
+<button class="btn" onclick="notify('در نسخه بعدی لینک دعوت میز خصوصی ساخته می‌شود.')">👥 ساخت میز خصوصی</button>
+<button class="btn" onclick="notify('جدول رتبه‌بندی در مرحله توسعه است.')">🏆 جدول برترین‌ها</button>
+</div>
+<section class="panel"><h2>📢 تبلیغات و حمایت از بازی</h2><p>جایگاه تبلیغات در منو و بین دست‌های بازی نمایش داده می‌شود؛ تبلیغات هنگام اجرای نوبت بازیکن مزاحم بازی نخواهد شد.</p></section>
+</main>
+<footer>HOKM CLUB · نسخه آزمایشی طراحی</footer>
+<script>
+const tg=window.Telegram?.WebApp;
+if(tg){tg.ready();tg.expand();}
+function notify(message){if(tg?.showAlert)tg.showAlert(message);else alert(message);}
+</script>
+</body></html>
